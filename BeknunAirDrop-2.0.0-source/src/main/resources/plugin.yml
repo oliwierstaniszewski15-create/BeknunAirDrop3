@@ -1,0 +1,14 @@
+name: BeknunAirDrop
+version: 2.0.0
+main: pl.beknun.airdrop.BeknunAirDrop
+api-version: '1.21'
+author: Beknun
+description: Weekend airdrop event with guardian waves and rewards.
+commands:
+  airdrop:
+    description: Manage BeknunAirDrop
+    usage: /airdrop <start|stop|setspawn|reload>
+    permission: beknunairdrop.admin
+permissions:
+  beknunairdrop.admin:
+    default: op

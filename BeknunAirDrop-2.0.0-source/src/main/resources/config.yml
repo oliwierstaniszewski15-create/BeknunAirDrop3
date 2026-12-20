@@ -1,0 +1,106 @@
+schedule:
+  enabled: true
+  interval-minutes: 30
+
+spawn:
+  # Set in game with /airdrop setspawn
+  world: ""
+  x: 0
+  y: 64
+  z: 0
+
+drop:
+  distance-min: 30
+  distance-max: 70
+  fall-height: 25
+  guard-radius-min: 5
+  guard-radius-max: 10
+  waves:
+    - ZOMBIE: 3
+      SKELETON: 2
+    - HUSK: 3
+      STRAY: 2
+    - PILLAGER: 2
+      VINDICATOR: 1
+
+performance:
+  cancel-if-empty: true
+
+# Each of the five reward rolls uses these weights.
+# Total chance must equal 100.
+# Armor "sets" award ONE random armor piece, not a full set.
+rewards:
+  stone_sword:
+    chance: 6
+    material: STONE_SWORD
+    name: "&7Stone Sword"
+    enchantments: ["sharpness:1"]
+  chainmail_piece:
+    chance: 5
+    kind: armor
+    items: [CHAINMAIL_HELMET, CHAINMAIL_CHESTPLATE, CHAINMAIL_LEGGINGS, CHAINMAIL_BOOTS]
+  bow:
+    chance: 5
+    material: BOW
+  crossbow:
+    chance: 5
+    material: CROSSBOW
+  iron_sword:
+    chance: 5
+    material: IRON_SWORD
+  iron_piece:
+    chance: 5
+    kind: armor
+    items: [IRON_HELMET, IRON_CHESTPLATE, IRON_LEGGINGS, IRON_BOOTS]
+  multishot_crossbow:
+    chance: 4
+    material: CROSSBOW
+    enchantments: ["multishot:1"]
+  power_infinity_bow:
+    chance: 3
+    material: BOW
+    enchantments: ["power:2", "infinity:1"]
+  diamond_piece:
+    chance: 3
+    kind: armor
+    items: [DIAMOND_HELMET, DIAMOND_CHESTPLATE, DIAMOND_LEGGINGS, DIAMOND_BOOTS]
+  diamond_sword:
+    chance: 4
+    material: DIAMOND_SWORD
+  golden_apples:
+    chance: 8
+    material: GOLDEN_APPLE
+    amount: 3
+  enchanted_golden_apple:
+    chance: 3
+    material: ENCHANTED_GOLDEN_APPLE
+  random_potions:
+    chance: 10
+    kind: potions
+  water_bucket:
+    chance: 6
+    material: WATER_BUCKET
+  lava_bucket:
+    chance: 4
+    material: LAVA_BUCKET
+  stone_pickaxe:
+    chance: 4
+    material: STONE_PICKAXE
+  iron_pickaxe:
+    chance: 4
+    material: IRON_PICKAXE
+  diamond_pickaxe:
+    chance: 3
+    material: DIAMOND_PICKAXE
+  stone_axe:
+    chance: 4
+    material: STONE_AXE
+  iron_axe:
+    chance: 4
+    material: IRON_AXE
+  diamond_axe:
+    chance: 3
+    material: DIAMOND_AXE
+  beknun_boomrod:
+    chance: 2
+    kind: boomrod
