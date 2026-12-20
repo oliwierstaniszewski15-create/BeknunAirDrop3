@@ -1,5 +1,4 @@
-
-name: BeknunAirDrop Build
+name: BeknunAirDrop 2.0.0 Build
 
 on:
   push:
